@@ -14,7 +14,7 @@ Sistema proprietário de análise quantitativa financeira — **paper trading e 
 | Backend | FastAPI (Python 3.12) |
 | Banco | PostgreSQL 16 |
 | Cache / Fila | Redis + Celery |
-| ML | scikit-learn (ensemble de 6 modelos) |
+| ML | scikit-learn (ensemble de 5 modelos) |
 | Dados | Yahoo Finance via yfinance |
 
 ---
